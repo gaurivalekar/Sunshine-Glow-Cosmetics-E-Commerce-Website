@@ -1,0 +1,104 @@
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  .main-header {
+    background-color: #ff69b4;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+  
+  .main-nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+  }
+  
+  .main-nav ul li a:hover,
+  .main-nav ul li a.active {
+    color: #6a1b9a;
+    border-bottom: 2px solid #fff;
+  }/* Earrings Section */
+#earrings {
+    padding: 60px 30px;
+    background-color: #fff0f5;
+  }
+  
+  .earring-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .earring-container h2 {
+    font-size: 32px;
+    color: #d63384;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 1px #fff;
+  }
+  
+  .earring-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+  }
+  
+  .earring-card {
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    padding: 20px;
+  }
+  
+  .earring-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .earring-card img {
+    width: 100%;
+    border-radius: 12px;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .earring-card h3 {
+    margin: 15px 0 8px;
+    font-size: 18px;
+    color: #c2185b;
+  }
+  
+  .earring-card p {
+    color: #333;
+    font-weight: bold;
+  }
+  

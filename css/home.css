@@ -1,0 +1,150 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  .main-header {
+    background-color: #ff69b4;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+  }
+  
+  .main-nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+  }
+  
+  .main-nav ul li a:hover,
+  .main-nav ul li a.active {
+    color: #6a1b9a;
+    border-bottom: 2px solid #fff;
+  }
+  
+  /* Explore Products */
+  .explore-products {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffe3ec;
+  }
+  
+  .explore-products h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #c2185b;
+  }
+  
+  .explore-products p {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+  
+  .btn {
+    background-color: #ff4081;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: background 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #e91e63;
+  }
+  
+  /* Features */
+  .features {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+  }
+  
+  .features h2 {
+    font-size: 30px;
+    color: #ad1457;
+    margin-bottom: 20px;
+  }
+  
+  .features ul {
+    list-style: none;
+    max-width: 800px;
+    margin: auto;
+  }
+  
+  .features ul li {
+    font-size: 18px;
+    padding: 10px;
+    border-bottom: 1px dashed #ff80ab;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #ffc0cb;
+    color: white;
+    padding: 40px 20px 20px;
+    margin-top: 40px;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+  }
+  
+  .footer-section h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .footer-section ul,
+  .footer-section p {
+    list-style: none;
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  
+  .footer-section a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .footer-section a:hover {
+    text-decoration: underline;
+  }
+  
+  footer .copyright {
+    text-align: center;
+    padding-top: 15px;
+    font-size: 14px;
+  }
+  

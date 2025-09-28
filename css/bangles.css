@@ -1,0 +1,102 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header styles */
+.bangles-header {
+  background-color: #ffe0f0;
+  color: #333;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #f06292;
+}
+
+.bangles-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.bangles-header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.bangles-header nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  background-color: #f06292;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.bangles-header nav ul li a:hover {
+  background-color: #d94b7d;
+}
+
+/* Section styles */
+.bangles-section {
+  padding: 40px 20px;
+  background-color: #fff5f8;
+  text-align: center;
+}
+
+.bangles-section h2 {
+  font-size: 2rem;
+  color: #e91e63;
+  margin-bottom: 30px;
+}
+
+/* Grid layout */
+.bangles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+/* Product card */
+.product-card {
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.product-card p {
+  color: #e91e63;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .bangles-header nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

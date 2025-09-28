@@ -1,0 +1,492 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffe6f2;
+    color: #d63384;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #ff9a9e, #ff6a88);
+    padding: 20px 50px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 2px;
+}
+
+/* Navigation Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+/* Navigation Links */
+.nav-link {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: 0.4s ease-in-out;
+    border-radius: 25px;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+    background: white;
+    color: #ff6a88;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: #ffccff;
+}
+
+section {
+    padding: 100px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease-in-out;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(255, 20, 147, 0.2);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    text-align: center;
+    width: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product:hover {
+    transform: scale(1.1) rotate(2deg);
+    box-shadow: 0px 10px 20px rgba(255, 20, 147, 0.4);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.product:hover img {
+    transform: scale(1.2);
+}
+
+.shop-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background: #ff66b2;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    box-shadow: 0px 0px 20px rgba(255, 20, 147, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.shop-btn:hover {
+    background: #ff99cc;
+    box-shadow: 0px 0px 25px rgba(255, 20, 147, 0.6);
+}
+
+@keyframes glowing {
+    0% { box-shadow: 0px 0px 10px rgba(255, 20, 147, 0.4); }
+    50% { box-shadow: 0px 0px 25px rgba(255, 20, 147, 0.6); }
+    100% { box-shadow: 0px 0px 10px rgba(255, 20, 147, 0.4); }
+}
+
+.shop-btn {
+    animation: glowing 1.5s infinite;
+}
+
+.floating {
+    animation: floatEffect 2s ease-in-out infinite alternate;
+}
+
+@keyframes floatEffect {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-10px); }
+}
+/* About Us Section Styling */
+#about {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #ff6a88), url('images/about-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    color: white;
+    padding: 20px;
+}
+
+/* Overlay Effect */
+.about-overlay {
+    background: rgba(221, 8, 104, 0.6);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* About Content */
+.about-content {
+    max-width: 700px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* About Title */
+.about-title {
+    font-size: 36px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+    opacity: 0;
+    animation: slideIn 1.2s ease-in-out forwards;
+}
+
+/* About Description */
+.about-description {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-weight: 300;
+    opacity: 0;
+    animation: slideIn 1.5s ease-in-out forwards;
+}
+
+/* Learn More Button */
+.learn-more-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 18px;
+    color: #ff6a88;
+    background: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.4s ease-in-out;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+    opacity: 0;
+    animation: fadeIn 2s ease-in-out forwards;
+}
+
+/* Hover Effect */
+.learn-more-btn:hover {
+    background: #ff9a9e;
+    color: white;
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.4);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+/* Products Section */
+#products {
+    padding: 60px 10%;
+    background: linear-gradient(135deg, #ffe3e3, #ffb6c1);
+    text-align: center;
+}
+
+/* Section Title */
+.section-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #d63384;
+    margin-bottom: 30px;
+}
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Product Card */
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Product Image */
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Product Info */
+.product-info {
+    padding: 15px;
+    text-align: center;
+}
+
+/* Product Title */
+.product-info h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Price */
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d63384;
+    margin-bottom: 5px;
+}
+
+/* Description */
+.desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Add to Cart Button */
+.add-to-cart {
+    background: #d63384;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: #b32e6e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Login Section Styling */
+#login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #ff69b4, #ff1493);
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255, 20, 147, 0.3);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+    width: 350px;
+}
+
+.login-box h2 {
+    color: #d81b60;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid #ff80ab;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background: #fff;
+    color: #333;
+    transition: all 0.3s ease-in-out;
+}
+
+.login-box input:focus {
+    border-color: #ff1493;
+    box-shadow: 0 0 10px rgba(255, 20, 147, 0.4);
+    transform: scale(1.02);
+}
+
+.login-btn {
+    width: 100%;
+    background: #ff1493;
+    color: #fff;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background: #c71585;
+    transform: scale(1.05);
+}
+
+.login-options {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.login-options a {
+    color: #ff1493;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+.login-options a:hover {
+    color: #c71585;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Floating Effect for Products */
+.product {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.product:hover {
+    animation: bounce 1s ease-in-out forwards;
+}
+
+/* Bounce Animation for Products and Button */
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    25% { transform: translateY(-10px); }
+    50% { transform: translateY(0); }
+    75% { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+}
+
+/* Section Animation - Slide In and Fade In */
+section.miracle-animation {
+    opacity: 1 !important;
+    transform: translateY(0) rotate(0deg) !important;
+    animation: slideIn 1s ease-out forwards;
+}
+
+@keyframes slideIn {
+    0% {
+        transform: translateY(50px) rotate(5deg);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* Shop Button Hover Effect */
+.shop-btn {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shop-btn:hover {
+    animation: bounce 1s ease-in-out forwards;
+    box-shadow: 0px 10px 30px rgba(255, 20, 147, 0.8);
+}
+
+/* Header Transition */
+header {
+    transition: background 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+/* Floating Animation for Products */
+.product {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}

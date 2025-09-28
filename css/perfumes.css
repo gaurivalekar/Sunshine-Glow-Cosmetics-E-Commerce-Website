@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff7fb;
+  color: #333;
+}
+
+header.perfume-header {
+  background-color: #ff99cc;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header.perfume-header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+header.perfume-header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+header.perfume-header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header.perfume-header nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.perfume-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.perfume-section h2 {
+  font-size: 26px;
+  color: #cc0066;
+  margin-bottom: 30px;
+}
+
+.perfume-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 2px solid #ffe6f0;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(255, 153, 204, 0.3);
+  transition: transform 0.3s;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.product-card h3 {
+  font-size: 18px;
+  color: #cc0066;
+  margin: 10px 0 5px;
+}
+
+.product-card p {
+  font-size: 16px;
+  color: #444;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(255, 105, 180, 0.3);
+}

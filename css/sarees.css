@@ -1,0 +1,160 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header */
+.saree-header {
+  background-color: #ff4081;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.saree-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.saree-header nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.saree-header nav ul li {
+  display: inline;
+  margin-right: 20px;
+}
+
+.saree-header nav ul li a {
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Section Styling */
+.saree-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.saree-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.saree-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.saree-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.saree-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.saree-card h3 {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #333;
+}
+
+.saree-card p {
+  font-size: 1rem;
+  color: #888;
+  margin-top: 5px;
+}
+
+/* Hover Effects */
+.saree-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.saree-card img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* Footer */
+.saree-footer {
+  background-color: #ff4081;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  margin-top: 40px;
+}
+
+.saree-footer p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .saree-header h1 {
+    font-size: 2rem;
+  }
+
+  .saree-header nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .saree-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .saree-card {
+    padding: 10px;
+  }
+
+  .saree-card h3 {
+    font-size: 1rem;
+  }
+
+  .saree-card p {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .saree-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .saree-card h3 {
+    font-size: 1rem;
+  }
+
+  .saree-card p {
+    font-size: 0.8rem;
+  }
+}
